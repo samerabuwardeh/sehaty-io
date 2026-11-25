@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="مخططك اليومي للسعرات والماكروز والماء."><title>مخططي اليومي | صحتي</title><link rel="stylesheet" href="style.css"><script src="index.js" defer></script></head>
+<body>
+<header class="site-header"><nav class="container nav" aria-label="التنقل الرئيسي"><a class="brand" href="index.html">صحتي</a><div class="nav-links"><a href="index.html">الرئيسية</a><a href="dashboard.html" aria-current="page">مخططي اليومي</a><a href="index.html#calculator">حاسبة السعرات والماكروز</a><a href="plans.html">الخطط والوصفات</a><a href="about.html">عن الموقع</a><a href="contact.html">اتصل بنا</a></div><div class="nav-actions"><button class="theme-toggle" type="button" aria-label="تبديل السمة" aria-pressed="false">☾ <span>الوضع الداكن</span></button><a class="nav-account" href="login.html">تسجيل الدخول التجريبي</a></div></nav></header>
+<main data-dashboard>
+  <header class="page-intro"><h1>مخططي اليومي</h1><p>تابع ما تناولته من السعرات والماكروز والماء.</p></header>
+  <section class="container content dashboard-content">
+    <p class="demo-banner">وضع تجريبي: تُحفظ بيانات المخطط في هذا المتصفح فقط، ولا يوجد حساب أو مزامنة مع خادم.</p>
+    <div class="cards metric-cards">
+      <article class="card"><h2>السعرات</h2><p>المتناول: <strong id="eaten-calories">0</strong> سعرة</p><p>الهدف: <strong id="target-calories">2000</strong> سعرة</p></article>
+      <article class="card"><h2>البروتين</h2><p><strong id="eaten-protein">0</strong> / <span id="target-protein">100</span> غ</p></article>
+      <article class="card"><h2>الكربوهيدرات</h2><p><strong id="eaten-carbs">0</strong> / <span id="target-carbs">250</span> غ</p></article>
+      <article class="card"><h2>الدهون</h2><p><strong id="eaten-fat">0</strong> / <span id="target-fat">65</span> غ</p></article>
+    </div>
+    <div class="dashboard-columns">
+      <section class="card"><h2>إضافة طعام</h2><p>ابحث عن عنصر غذائي معروف؛ القيم لكل حصة موضحة بعد الإضافة.</p>
+        <form id="food-form" class="form"><label for="food-search">اسم الطعام</label><input id="food-search" list="food-options" required placeholder="ابحث مثلاً: بيض أو خبز"><datalist id="food-options"></datalist><label for="food-quantity">عدد الحصص</label><input id="food-quantity" type="number" min="0.25" max="20" step="0.25" value="1" required><p id="food-error" class="error" role="alert" aria-live="polite"></p><button class="button" type="submit">أضف إلى سجل اليوم</button></form>
+        <h3>سجل اليوم</h3><ul id="food-list" class="food-list"></ul>
+      </section>
+      <section class="card"><h2>الماء</h2><p>الماء المسجل: <strong id="eaten-water">0</strong> / 2000 مل (هدف إرشادي)</p><div class="inline-actions"><button id="water-add" class="button" type="button">أضف 250 مل</button><button id="water-remove" class="button button-outline" type="button">احذف 250 مل</button></div><a class="button" href="plans.html">استعرض الوصفات</a></section>
+    </div>
+    <p class="note">أرقام العناصر الغذائية تقديرية وقد تختلف باختلاف حجم الحصة وطريقة التحضير.</p>
+  </section>
+</main>
+<footer class="site-footer"><div class="container footer-content"><a class="brand" href="index.html">صحتي</a><nav aria-label="روابط إضافية"><a href="privacy.html">الخصوصية</a><a href="about.html">عن الموقع</a><a href="contact.html">اتصل بنا</a></nav><small>© 2026 صحتي</small></div></footer>
+</body></html>

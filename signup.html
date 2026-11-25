@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="أنشئ حساباً تجريبياً على صحتي وابدأ رحلتك الصحية.">
+  <title>إنشاء حساب | صحتي</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js" defer></script>
+</head>
+<body>
+  <header class="site-header auth-header">
+    <nav class="container nav" aria-label="التنقل الرئيسي">
+      <a class="brand" href="index.html">صحتي</a>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" aria-label="تبديل السمة" aria-pressed="false">☾ <span>الوضع الداكن</span></button>
+        <a class="nav-account" href="index.html">العودة للرئيسية</a>
+      </div>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="auth-shell" aria-labelledby="signup-title">
+      <div class="auth-panel">
+        <p class="eyebrow">ابدأ رحلتك</p>
+        <h1 id="signup-title">إنشاء حساب</h1>
+        <p class="lead">أنشئ حسابك لتكون أقرب إلى أهدافك الصحية.</p>
+        <form class="auth-form" data-account-form>
+          <label for="full-name">الاسم</label>
+          <input id="full-name" name="name" type="text" autocomplete="name" required>
+          <label for="email">البريد الإلكتروني</label>
+          <input id="email" name="email" type="email" autocomplete="email" required placeholder="name@example.com">
+          <label for="password">كلمة المرور</label>
+          <div class="password-field">
+            <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required aria-describedby="password-hint">
+            <button type="button" data-toggle-password aria-controls="password" aria-pressed="false">إظهار</button>
+          </div>
+          <small id="password-hint">استخدم 8 أحرف على الأقل.</small>
+          <label for="password-confirm">تأكيد كلمة المرور</label>
+          <input id="password-confirm" name="password-confirm" type="password" autocomplete="new-password" minlength="8" required>
+          <label class="terms-label"><input type="checkbox" name="terms" required> أوافق على <a href="privacy.html">سياسة الخصوصية</a>.</label>
+          <button class="button" type="submit">إنشاء حساب</button>
+          <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+        </form>
+        <p class="auth-switch">لديك حساب بالفعل؟ <a href="login.html">سجل الدخول</a></p>
+        <p class="auth-disclaimer">واجهة تجريبية: لن يتم إنشاء حساب أو حفظ كلمة المرور حتى ربط الموقع بخادم آمن.</p>
+      </div>
+      <div class="auth-image">
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1100&q=85" alt="وجبة صحية متنوعة بألوان طبيعية" width="1100" height="900">
+        <div class="auth-image-caption"><h2>اختر التوازن الذي يناسبك</h2><p>ابدأ بخطوة بسيطة، وواصل بطريقتك.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-content"><a class="brand" href="index.html">صحتي</a><nav aria-label="روابط إضافية"><a href="privacy.html">الخصوصية</a><a href="about.html">عن الموقع</a><a href="contact.html">اتصل بنا</a></nav><small>© 2026 صحتي</small></div></footer>
+</body>
+</html>

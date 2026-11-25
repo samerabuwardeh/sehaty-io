@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="سجل الدخول إلى صحتي للوصول إلى تجربتك الصحية.">
+  <title>تسجيل الدخول | صحتي</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js" defer></script>
+</head>
+<body>
+  <header class="site-header auth-header">
+    <nav class="container nav" aria-label="التنقل الرئيسي">
+      <a class="brand" href="index.html">صحتي</a>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" aria-label="تبديل السمة" aria-pressed="false">☾ <span>الوضع الداكن</span></button>
+        <a class="nav-account" href="index.html">العودة للرئيسية</a>
+      </div>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="auth-shell" aria-labelledby="login-title">
+      <div class="auth-panel">
+        <p class="eyebrow">مرحباً بعودتك</p>
+        <h1 id="login-title">تسجيل الدخول</h1>
+        <p class="lead">دخول تجريبي لفتح مخططك اليومي على هذا الجهاز.</p>
+        <form class="auth-form" data-account-form>
+          <label for="email">البريد الإلكتروني</label>
+          <input id="email" name="email" type="email" autocomplete="email" required placeholder="name@example.com">
+          <label for="password">كلمة المرور</label>
+          <div class="password-field">
+            <input id="password" name="password" type="password" autocomplete="current-password" required>
+            <button type="button" data-toggle-password aria-controls="password" aria-pressed="false">إظهار</button>
+          </div>
+          <button class="button" type="submit">دخول</button>
+          <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+        </form>
+        <p class="auth-switch">ليس لديك حساب؟ <a href="signup.html">أنشئ حساباً جديداً</a></p>
+        <p class="auth-disclaimer">واجهة تجريبية: لا يتم التحقق من الحساب ولا تُحفظ كلمة المرور. بيانات المخطط تبقى محلية في هذا المتصفح.</p>
+      </div>
+      <div class="auth-image">
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1100&q=85" alt="وجبة صحية متنوعة بألوان طبيعية" width="1100" height="900">
+        <div class="auth-image-caption"><h2>اعتنِ بنفسك، كل يوم</h2><p>خطوات صغيرة تصنع فرقاً كبيراً.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-content"><a class="brand" href="index.html">صحتي</a><nav aria-label="روابط إضافية"><a href="privacy.html">الخصوصية</a><a href="about.html">عن الموقع</a><a href="contact.html">اتصل بنا</a></nav><small>© 2026 صحتي</small></div></footer>
+</body>
+</html>
