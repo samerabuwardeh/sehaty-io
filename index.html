@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="احسب احتياجك اليومي من السعرات الحرارية بسهولة، وتعرّف على الخطط الغذائية المناسبة لأهدافك الصحية.">
+  <meta name="theme-color" content="#087f7f">
+  <title>صحتي | حاسبة السعرات الحرارية والخطط الغذائية</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><nav class="container nav" aria-label="التنقل الرئيسي">
+    <a class="brand" href="index.html">صحتي</a>
+    <div class="nav-links"><a href="index.html" aria-current="page">الرئيسية</a><a href="dashboard.html">مخططي اليومي</a><a href="#calculator">حاسبة السعرات والماكروز</a><a href="plans.html">الخطط والوصفات</a><a href="about.html">عن الموقع</a><a href="contact.html">اتصل بنا</a></div>
+    <div class="nav-actions"><button class="theme-toggle" type="button" aria-label="تبديل السمة" aria-pressed="false">☾ <span>الوضع الداكن</span></button><a class="nav-account" href="login.html">تسجيل الدخول</a></div>
+  </nav></header>
+  <main>
+    <section class="hero container">
+      <div><p class="eyebrow">خطوات بسيطة نحو صحة أفضل</p><h1>ابدأ رحلة صحية <span class="text-accent">تناسبك</span></h1><p class="lead">اكتشف تقدير احتياجك اليومي من الطاقة، واستكشف أفكارًا غذائية متوازنة تساعدك على بناء عادات تدوم.</p><a class="button" href="#calculator">ابدأ حساب السعرات</a> <a class="button button-outline" href="plans.html">تصفح الخطط</a><div class="hero-proof"><span>✓ معلومات واضحة</span><span>✓ حساب فوري</span><span>✓ خصوصيتك أولًا</span></div></div>
+      <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1000&q=80" alt="وجبة متوازنة من الخضروات والحبوب" width="1000" height="700" fetchpriority="high">
+    </section>
+    <section class="section soft-bg"><div class="container"><h2>أدوات تساعدك على التخطيط</h2><div class="cards">
+      <article class="card feature-card"><span class="feature-icon" aria-hidden="true">⌁</span><h3>حاسبة السعرات والماكروز</h3><p>احصل على تقدير يومي للسعرات والبروتين والكربوهيدرات والدهون.</p><a href="#calculator">استخدم الحاسبة ←</a></article>
+      <article class="card feature-card"><span class="feature-icon" aria-hidden="true">◷</span><h3>مخططي اليومي</h3><p>سجّل وجباتك وماءك، وتابع ما استهلكته من احتياجاتك اليومية.</p><a href="dashboard.html">افتح المخطط ←</a></article>
+      <article class="card feature-card"><span class="feature-icon" aria-hidden="true">✿</span><h3>خطط غذائية متنوعة</h3><p>تعرّف على أفكار للتغذية المتوازنة وخيارات تناسب أهدافك.</p><a href="plans.html">استكشف الخطط ←</a></article>
+      <article class="card feature-card"><span class="feature-icon" aria-hidden="true">♡</span><h3>معلومات واضحة</h3><p>اقرأ عن طريقة عمل الموقع وكيفية التعامل مع بياناتك.</p><a href="about.html">اعرف المزيد ←</a></article>
+    </div></div></section>
+    <section class="section container" id="calculator">
+      <div class="section-heading"><h2>حاسبة السعرات الحرارية اليومية</h2><p>أدخل بياناتك للحصول على تقدير تقريبي للاحتياج اليومي.</p></div>
+      <div class="calculator-layout">
+        <form id="calorie-form" class="card form" novalidate>
+          <label for="age">العمر (سنة)</label><input id="age" name="age" type="number" min="15" max="100" required inputmode="numeric" placeholder="مثال: 25">
+          <label for="gender">الجنس</label><select id="gender" name="gender"><option value="male">ذكر</option><option value="female">أنثى</option></select>
+          <label for="height">الطول (سم)</label><input id="height" name="height" type="number" min="100" max="250" required inputmode="decimal" placeholder="مثال: 175">
+          <label for="weight">الوزن (كجم)</label><input id="weight" name="weight" type="number" min="30" max="300" step="0.1" required inputmode="decimal" placeholder="مثال: 70">
+          <label for="activity">مستوى النشاط</label><select id="activity" name="activity"><option value="1.2">قليل الحركة أو دون تمرين</option><option value="1.375">نشاط خفيف (1–3 أيام أسبوعياً)</option><option value="1.55">نشاط متوسط (3–5 أيام أسبوعياً)</option><option value="1.725">نشاط مرتفع (6–7 أيام أسبوعياً)</option><option value="1.9">نشاط يومي مكثف</option></select>
+          <button class="button" type="submit">احسب احتياجي</button><p id="form-error" class="error" role="alert" aria-live="polite"></p>
+        </form>
+        <section id="result" class="card result" aria-live="polite" aria-atomic="true"><h3>نتيجة تقديرية</h3><p>أدخل بياناتك في الحاسبة لعرض احتياجك اليومي التقريبي.</p></section>
+      </div>
+      <p class="note">الحساب تقديري لأغراض التوعية فقط ولا يغني عن استشارة الطبيب أو أخصائي التغذية.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-content"><a class="brand" href="index.html">صحتي</a><nav aria-label="روابط إضافية"><a href="privacy.html">الخصوصية</a><a href="about.html">عن الموقع</a><a href="contact.html">اتصل بنا</a></nav><small>© <span id="year">2026</span> صحتي</small></div></footer>
+</body>
+</html>
